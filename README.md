@@ -10,7 +10,7 @@ A curated, evidence-first portfolio of cybersecurity, networking, security opera
 - [SOC Investigations](security-operations/soc-investigations/README.md) — ongoing analyst practice using synthetic training datasets. Individual investigations are only considered completed when evidence and findings are documented.
 
 ## Technical learning
-- [Humans as Attack Vectors — TryHackMe](security-operations/humans-as-attack-vectors/README.md)
+- [Humans as Attack Vectors — TryHackMe](cybersecurity/humans-as-attack-vectors/README.md)
 - [Operational Technology & Industrial Control Systems — TryHackMe](cybersecurity/operational-technology/README.md)
 - [Intro to LAN — TryHackMe](cybersecurity/intro-to-lan/README.md)
 - [Python: Simple Demo — TryHackMe](cybersecurity/python-simple-demo/README.md)

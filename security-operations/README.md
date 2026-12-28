@@ -7,5 +7,3 @@ A practical case based on **synthetic PCAP and log data**, analyzed with Suricat
 
 **Next work:** independently verify exercise authorization, count all distinct ports from deduplicated evidence, and record a final case disposition.
 
-## [Humans as Attack Vectors](humans-as-attack-vectors/README.md)
-TryHackMe room on social engineering: why employees are targeted, common human-focused attack types, and mitigation versus detection from a SOC perspective.
