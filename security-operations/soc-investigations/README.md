@@ -8,7 +8,7 @@
 ## Investigation objective
 Assess a series of TCP SYN attempts from a simulated scanner to a simulated target, determine whether the underlying observations support service discovery and evaluate an alternative explanation that the activity was an approved inventory exercise.
 
-The dataset is **simulated**, not a network capture from a private HomeLab or a production environment.
+The dataset is **simulated**.
 
 ## Observed evidence
 
@@ -59,5 +59,3 @@ The accompanying synthetic note described an inventory exercise. Its time and as
 - False-positive versus benign-true-positive classification
 - SOC case narrative and incident-report recommendations
 
-## Disclosure boundary
-No real/private HomeLab IPs, hostnames, management URLs, topology, access commands, software deployment information or raw logs are included. This case uses synthetic training data only and must not be interpreted as evidence of a real intrusion.

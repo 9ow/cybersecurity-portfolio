@@ -24,7 +24,7 @@ A technical learning portfolio on layered network defence, Cisco IOS security co
 - IOS command availability varies by platform, software train and licence. Validate against the actual practical exercise image before execution.
 - A secure deployment must test authorized success, unauthorized denial, failover behaviour, logging and recovery; configuration text alone does not prove enforcement.
 - Uploaded exam practice/dump documents were treated as **secondary prompts**, not authoritative configuration evidence. Their copyrighted question banks and answer keys have not been redistributed.
-- No personal identities, student identifiers, grades, passwords, server secrets, private infrastructure, screenshots from a HomeLab, or unreviewed images are included.
+- No personal identities, student identifiers, grades, passwords, server secrets, private infrastructure or unreviewed images are included.
 - The existing folders and screenshot placeholders have been retained. The legacy [topic navigation](WEEKLY_INDEX.md) redirects here.
 
 ## Learning outcomes

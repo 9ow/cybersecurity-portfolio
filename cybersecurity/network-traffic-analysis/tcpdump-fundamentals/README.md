@@ -6,7 +6,7 @@
 
 ## Objective
 
-Verify tcpdump availability, identify available capture interfaces, collect a bounded sample of network traffic, save packets to a PCAP file, and inspect captured packets offline. The exercise used an isolated HTB training VM, not a personal HomeLab.
+Verify tcpdump availability, identify available capture interfaces, collect a bounded sample of network traffic, save packets to a PCAP file, and inspect captured packets offline. The exercise used an isolated HTB training VM.
 
 ## Verified workflow
 
@@ -121,7 +121,7 @@ This workflow supports initial network baselining, traffic triage, packet-level 
 
 ## Evidence handling
 
-The exercise was performed on an HTB training VM. The five terminal screenshots are included as evidence from the HTB training VM. They were reviewed for unnecessary sensitive information before publication. The PCAP itself is not included. No private HomeLab captures or configuration are included.
+The exercise was performed on an HTB training VM. The five terminal screenshots are included as evidence from the HTB training VM. They were reviewed for unnecessary sensitive information before publication. The PCAP itself is not included.
 
 ## Scope
 
